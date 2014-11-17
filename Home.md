@@ -26,6 +26,7 @@
 
 * * *
 
-- Documentation
-    + [doxygen](http://www.stack.nl/~dimitri/doxygen/)
-    + [sphinx](http://sphinx-doc.org/)
+Resources
+- [doxygen](http://www.stack.nl/~dimitri/doxygen/)
+- [C++ Quick Reference](http://www.sourcepole.com/sources/programming/cpp/cppqref.html)
+- [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.html)
