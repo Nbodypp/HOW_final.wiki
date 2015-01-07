@@ -4,4 +4,5 @@ Use Valgrind:
 
 which will output a file called ``callgrind.out.*``  which can be opened with
 
-``qcachegrind callgrind.out.*``
+``qcachegrind callgrind.out.*`` (os/x)
+``kcachegrind callgrind.out.*`` (Linux, I think)
